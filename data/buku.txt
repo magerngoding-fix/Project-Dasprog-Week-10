@@ -1,0 +1,4 @@
+B001|Algoritma dan Pemrograman|5
+B002|Struktur Data C++|3
+B003|Basis Data Relasional|7
+B004|Sistem Operasi Linux|4

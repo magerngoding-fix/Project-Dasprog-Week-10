@@ -1,0 +1,4 @@
+# Abaikan file object dan executable hasil kompilasi
+*.o
+*.exe
+perpustakaan
